@@ -1,0 +1,49 @@
+{
+  "name": "mahagenco-tsx",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@expo/vector-icons": "^15.1.1",
+    "@react-navigation/native": "^7.3.1",
+    "@react-navigation/native-stack": "^7.17.3",
+    "expo": "~56.0.11",
+    "expo-status-bar": "~56.0.4",
+    "react": "19.2.3",
+    "react-native": "0.85.3",
+    "react-native-chart-kit": "^6.12.3",
+    "react-native-gesture-handler": "^3.0.1",
+    "react-native-reanimated": "^4.4.1",
+    "react-native-safe-area-context": "^5.8.0",
+    "react-native-screens": "^4.25.2",
+    "react-native-svg": "^15.15.5"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.2",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true,
+  "extra": {
+    "eas": {
+      "projectId": "77c7285e-0d30-4611-8bb1-f046ac67b599"
+    }
+  },
+  "expo": {
+    "android": {
+      "package": "com.shivamkalbande23.mahagencotsx"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a2bc97ec-e3f6-45cc-8ddf-155cd5dbf662"
+      }
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
